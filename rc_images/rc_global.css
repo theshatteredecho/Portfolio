@@ -1,3 +1,13 @@
+@font-face {
+  font-family: Lexend Mega Black;
+  src: url(LexendMega-Black.ttf);
+}
+@font-face {
+  font-family: Lexend Mega SemiBold;
+  src: url(LexendMega-SemiBold.ttf);
+}
+
+
 h1, h2, h3 { margin:0; padding:0; font-weight:normal; font-style:normal; }
 .body_index_html a { color:#F2F5F9; } 
 .body_index_html a:visited { color:#F2F5F9; } 
